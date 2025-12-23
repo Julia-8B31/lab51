@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.io.Reader;
 import java.util.List;
 
+
 public class MultiReader extends Reader {//расширяет ридер
     private final List<Reader> readers;//список ридеров
     private int currentReader = 0;//индекс текущего активного ридера

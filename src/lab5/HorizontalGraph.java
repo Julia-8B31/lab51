@@ -4,6 +4,7 @@ import java.io.PrintWriter;
 import java.util.Collections;
 import java.util.Map;
 
+
 public class HorizontalGraph extends GraphWriter {
 
     public HorizontalGraph(PrintWriter writer) {

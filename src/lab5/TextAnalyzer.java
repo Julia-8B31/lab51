@@ -5,6 +5,7 @@ import java.io.Reader;
 import java.util.HashMap;
 import java.util.Map;
 
+
 public class TextAnalyzer {
 
     public Map<Character, Integer> analyze(Reader reader, AppConfig config) throws IOException {

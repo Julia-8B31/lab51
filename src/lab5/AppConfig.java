@@ -24,6 +24,7 @@ public final class AppConfig {
         this.allChars = builder.allChars;
         this.ignoreCase = builder.ignoreCase;
 
+
     }
     //геттеры-даем доступ к полям, но не позволяем их менять
     public List<File> getInputFiles() { return inputFiles; }

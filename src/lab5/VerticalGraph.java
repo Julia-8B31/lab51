@@ -3,6 +3,7 @@ package lab5;
 import java.io.PrintWriter;
 import java.util.*;
 
+
 public class VerticalGraph extends GraphWriter {
 
     public VerticalGraph(PrintWriter writer) {
