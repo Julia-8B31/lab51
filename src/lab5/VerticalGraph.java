@@ -49,5 +49,6 @@ public class VerticalGraph extends GraphWriter {
         }
         writer.println();
     }
+
 }
 
