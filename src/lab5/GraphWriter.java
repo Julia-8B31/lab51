@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.Map;
 
+
 public abstract class GraphWriter {
     protected PrintWriter writer;//доступно во всех наследниках
 
